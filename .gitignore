@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtualenvs ---
+.venv/
+venv/
+env/
+
+# --- Generated reports (regenerate via `python extract.py`) ---
+report-*.json
+
+# --- Editor / OS noise ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Windows NTFS Zone.Identifier alternate-data-streams ---
+# These are mark-of-the-web stubs WSL surfaces as separate files.
+*:Zone.Identifier
+
+# --- Local scratch ---
+config backup.json
+*.bak
+*.tmp

@@ -1,0 +1,14 @@
+{
+  "Default": {
+    "UniclassCodes": [
+      "TfNSW_UniclassAssetLocationCode",
+      "TfNSW_UniclassAssetLocationTitle",
+      "Uniclass_CoCode",
+      "Uniclass_CoTitle",
+      "Uniclass_EnCode",
+      "Uniclass_EnTitle",
+      "Uniclass_SLCode"
+    ]
+  },
+  "Custom": {}
+}
