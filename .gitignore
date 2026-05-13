@@ -28,3 +28,6 @@ Thumbs.db
 config backup.json
 *.bak
 *.tmp
+
+# --- Data fixtures (distributed out-of-band, e.g. OneDrive) ---
+data/
